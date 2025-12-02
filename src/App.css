@@ -1,0 +1,210 @@
+/* ============================
+   GLOBAL / LAYOUT GENERAL
+============================ */
+:root {
+  --pink: #d63384;
+  --pink-dark: #b0256a;
+  --pink-light: #f8d7e5;
+  --gray: #555;
+  --soft-gray: #f7f7f7;
+  --radius: 14px;
+  --transition: 0.25s ease;
+}
+
+body {
+  background: #ffffff;
+  font-family: "Nunito", "Poppins", sans-serif;
+  color: var(--gray);
+  margin: 0;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+/* ============================
+   LOGO (sin efectos)
+============================ */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: none;
+}
+.logo:hover {
+  transform: none;
+  filter: none;
+}
+
+/* Animación opcional (no se usa en logo principal) */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ============================
+   CARDS
+============================ */
+.card {
+  padding: 1.8em;
+  background: white;
+  border-radius: var(--radius);
+  border: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card-img-top {
+  filter: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+/* ============================
+   TEXTOS
+============================ */
+.text-pink {
+  color: var(--pink) !important;
+}
+
+/* ============================
+   BOTONES
+============================ */
+.btn-pink {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: #fff !important;
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.btn-pink:hover {
+  background-color: var(--pink-dark);
+  border-color: var(--pink-dark);
+  transform: scale(1.03);
+}
+
+.btn-pink-sm {
+  background-color: var(--pink);
+  border-color: var(--pink);
+  color: #fff !important;
+  padding: 6px 10px;
+  border-radius: 10px;
+  transition: var(--transition);
+}
+
+.btn-pink-sm:hover {
+  background-color: var(--pink-dark);
+  border-color: var(--pink-dark);
+  transform: scale(1.05);
+}
+
+/* ============================
+   TABLAS
+============================ */
+table {
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.table thead {
+  background: var(--pink-light);
+}
+
+.table tbody tr:hover {
+  background: #fff5fb;
+}
+
+/* ============================
+   UTILIDADES
+============================ */
+.read-the-docs {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* ============================
+   HEADER — ESTILO CAFETERÍA PREMIUM
+============================ */
+
+/* Contenedor del header */
+.header-premium {
+  background: #fff3f8 !important;
+  padding: 3.5rem 0 !important; /* ⭐ ALTURA MUY ALTA */
+  border-bottom: 4px solid #e4b4c9 !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07) !important;
+  width: 100%;
+}
+
+/* Logo principal */
+.header-logo {
+  height: 140px !important; /* ⭐ LOGO XXL */
+  width: auto !important;
+  object-fit: contain !important;
+}
+
+/* Título */
+.header-title {
+  font-size: 3rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px;
+  color: #c0396b !important;
+}
+
+/* Contenedor menú */
+.header-nav {
+  display: flex !important;
+  align-items: center !important;
+  gap: 2rem !important;
+}
+
+/* Links del menú */
+.header-link {
+  font-size: 1.6rem !important; /* ⭐ TEXTO MUY GRANDE */
+  font-weight: 700 !important;
+  color: #7a4a58 !important;
+  text-decoration: none !important;
+  transition: 0.25s ease;
+}
+
+.header-link:hover {
+  color: #d63384 !important;
+  transform: translateY(-3px);
+}
+
+/* Botón logout */
+.header-btn-logout {
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+  color: #d9534f !important;
+  background: transparent !important;
+  border: none !important;
+}
+.header-btn-logout:hover {
+  color: #b52d2a !important;
+}
+
+/* Carrito */
+.header-cart {
+  font-size: 1.6rem !important;
+  font-weight: 700 !important;
+  background: #ffd6e5 !important;
+  padding: 0.8rem 1.5rem !important;
+  border-radius: 12px !important;
+  border: 2px solid #f1b6cc !important;
+  text-decoration: none !important;
+  color: #c0396b !important;
+}
+
+.header-cart:hover {
+  background: #ffc2da !important;
+}

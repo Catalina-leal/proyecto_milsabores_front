@@ -1,0 +1,616 @@
+/* ===========================================
+   🌿 PALETA STARBUCKS PREMIUM
+=========================================== */
+:root {
+  --starbucks-green: #000000;
+  --starbucks-green-light: #2d544c;
+  --starbucks-cream: #f7f3ee;
+  --starbucks-brown: #4b2e2b;
+  --text-dark: #000000;
+  --text-light: #ffffff;
+  --radius: 12px;
+  --transition: 0.25s ease;
+  --font-main: "Poppins", "Nunito", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--starbucks-cream);
+  color: var(--text-dark);
+}
+
+/* ===========================================
+   🌿 HEADER STARBUCKS
+=========================================== */
+.header-starbucks {
+  background: var(--starbucks-green);
+  padding: 2.8rem 0; /* HEADER ALTO */
+  width: 100%;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+  border-bottom: 4px solid var(--starbucks-green-light);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 2rem;
+}
+
+.header-logo {
+  height: 110px;
+  width: auto;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header-link {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--starbucks-cream);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.header-link:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Botón carrito */
+.header-cart {
+  background: #ffffff;
+  color: var(--starbucks-green);
+  padding: 0.6rem 1.2rem;
+  border-radius: 22px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header-cart:hover {
+  background: var(--starbucks-green-light);
+  color: white;
+}
+
+/* Botón logout */
+.header-logout {
+  font-size: 1.2rem;
+  color: #ffdddd;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.header-logout:hover {
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+/* ===========================================
+   🌿 FOOTER STARBUCKS
+=========================================== */
+.footer-starbucks {
+  background: var(--starbucks-green);
+  color: var(--starbucks-cream);
+  padding: 3rem 0;
+  margin-top: 4rem;
+}
+
+.footer-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 1.5rem;
+}
+
+.footer-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.footer-link {
+  display: block;
+  color: var(--starbucks-cream);
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  margin-left: 5px;
+}
+
+/* Redes sociales */
+.footer-social i {
+  font-size: 1.8rem;
+  margin-right: 12px;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.footer-social i:hover {
+  transform: scale(1.2);
+  color: #ffffff;
+}
+
+/* Copyright */
+.footer-copy {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  opacity: 0.8;
+}
+/* ===============================
+   🍃 ESTILO STARBUCKS PREMIUM
+=================================*/
+
+/* VERDES STARBUCKS */
+:root {
+  --sb-green: #000;          /* antes: #1e3932 */
+  --sb-green-light: #333;    /* antes: #3b5f52 */
+  --sb-cream: #f7f2e9;
+  --sb-brown: #6f4e37;
+  --sb-shadow: rgba(0,0,0,0.12);
+}
+
+
+/* ⭐ TÍTULO */
+.starbucks-title {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: var(--sb-green);
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ⭐ INPUTS */
+.starbucks-input {
+  border-radius: 12px;
+  padding: 12px;
+  border: 2px solid var(--sb-green);
+  background: var(--sb-cream);
+  color: var(--sb-green);
+  font-weight: 600;
+}
+
+.starbucks-input:focus {
+  border-color: var(--sb-green-light);
+  box-shadow: 0 0 6px var(--sb-green-light);
+}
+
+/* ⭐ CARDS */
+.starbucks-card {
+  background: var(--sb-cream);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px var(--sb-shadow);
+  transition: 0.2s ease;
+}
+
+.starbucks-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 22px var(--sb-shadow);
+}
+
+/* ⭐ IMAGEN */
+.starbucks-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+/* ⭐ INFO */
+.starbucks-body {
+  padding: 18px;
+}
+
+.starbucks-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--sb-green);
+}
+
+.starbucks-price {
+  font-size: 1.3rem;
+  color: var(--sb-brown);
+  font-weight: 700;
+}
+
+/* ⭐ BOTÓN NEGRO RESERVE */
+.starbucks-btn {
+  background: #000;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-weight: 700;
+  border: none;
+  transition: 0.25s ease;
+}
+
+.starbucks-btn:hover {
+  background: #222;
+  transform: scale(1.05);
+}
+
+/* ⭐ BOTÓN OUTLINE NEGRO */
+.starbucks-btn-outline {
+  background: transparent;
+  border: 2px solid #000;
+  color: #000;
+  padding: 10px 18px;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.starbucks-btn-outline:hover {
+  background: #000;
+  color: white !important;
+}
+
+/* TEXTO VACÍO */
+.text-starbucks {
+  color: var(--sb-green);
+  font-weight: 700;
+}
+/* ============================================================
+   🌪️ ANIMACIÓN "LATTE SWIRL" PARA LAS CARDS DEL CATÁLOGO
+   ============================================================ */
+
+/* Contenedor de la card con pseudo-elementos */
+.starbucks-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Capa superior que hace el "swirl latte" */
+.starbucks-card::before {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -120%;
+  width: 300%;
+  height: 300%;
+  background: radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.2),
+      transparent 70%
+  );
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.8s ease;
+  opacity: 0;
+}
+
+/* Efecto latte swirl al pasar el mouse */
+.starbucks-card:hover::before {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Efecto de elevación */
+.starbucks-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* BRILLO LATERAL ELEGANTE */
+.starbucks-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.18),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.8s ease;
+}
+
+.starbucks-card:hover::after {
+  left: 120%;
+}
+/* ================================
+   ⭐ ESTILO STARBUCKS PREMIUM
+================================ */
+
+.historia-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+/* TÍTULO PRINCIPAL */
+.historia-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1e3932; /* verde Starbucks */
+  letter-spacing: 1px;
+}
+
+/* CARD PRINCIPAL */
+.historia-card {
+  background: #111; /* estilo Starbucks Reserve */
+  padding: 2.8rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  color: #f3f3f3;
+  line-height: 1.8rem;
+}
+
+/* PÁRRAFOS */
+.historia-text {
+  font-size: 1.2rem;
+  margin-bottom: 1.4rem;
+  color: #e8e8e8;
+  line-height: 1.9;
+}
+
+/* FRASE FINAL */
+.historia-frase {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #d4a574; /* dorado Starbucks Reserve */
+}
+
+/* SUBTÍTULO */
+.historia-subtitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #d4a574;
+  margin-bottom: 1rem;
+}
+
+/* VIDEO */
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* EFECTO PREMIUM DE STARBUCKS */
+.historia-card:hover {
+  transform: translateY(-4px);
+  transition: 0.4s ease;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+}
+/* ===============================
+   ☕ CREAR CUENTA — Starbucks Style
+================================ */
+
+.crear-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 1rem;
+}
+
+.crear-card {
+  background: #0d0d0d;               /* negro Starbucks Reserve */
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  border: 1px solid #c7a17a;         /* dorado Starbucks */
+  animation: fadeIn 0.4s ease;
+}
+
+.crear-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #c7a17a;                    /* dorado */
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.crear-label {
+  color: #eaeaea;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.crear-input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-top: 0.4rem;
+  background: #1a1a1a;
+  color: white;
+  border-radius: 10px;
+  border: 1px solid #333;
+  outline: none;
+  transition: 0.3s ease;
+  font-size: 1rem;
+}
+
+.crear-input:focus {
+  border-color: #c7a17a;
+  box-shadow: 0 0 8px rgba(199,161,122,0.4);
+}
+
+.crear-btn {
+  margin-top: 2rem;
+  width: 100%;
+  padding: 1rem;
+  background: #1e3932;              /* verde Starbucks */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.crear-btn:hover {
+  background: #294f47;
+  transform: translateY(-2px);
+}
+
+.crear-login {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #ddd;
+}
+
+.crear-link {
+  color: #c7a17a;
+  font-weight: 600;
+}
+
+.crear-link:hover {
+  color: white;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+/* ===============================
+   ☕ LOGIN — Starbucks Reserve Style
+================================ */
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 5rem 1rem;
+}
+
+.login-card {
+  background: #0d0d0d; /* Negro premium Starbucks Reserve */
+  padding: 3rem 2rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #c7a17a; /* Dorado Starbucks */
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  animation: fadeIn 0.4s ease;
+}
+
+.login-title {
+  color: #c7a17a;
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-input {
+  background: #1a1a1a;
+  color: white;
+  border: 1px solid #333;
+  padding: 0.9rem 1.1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  outline: none;
+  transition: .3s ease;
+  font-size: 1rem;
+}
+
+.login-input:focus {
+  border-color: #c7a17a;
+  box-shadow: 0 0 8px rgba(199,161,122,0.4);
+}
+
+.login-btn {
+  background: #1e3932; /* Verde Starbucks */
+  color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border: none;
+  transition: 0.3s;
+  margin-top: .5rem;
+}
+
+.login-btn:hover {
+  background: #294f47;
+  transform: translateY(-2px);
+}
+
+.login-error {
+  color: #ff6b6b;
+  text-align: center;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.login-register {
+  color: #ddd;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.login-link {
+  color: #c7a17a;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  color: white;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+/* Habilita clics siempre */
+.starbucks-card, 
+.starbucks-btn, 
+.starbucks-btn-outline, 
+.starbucks-body, 
+a, button {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* Evita que un overlay invisible bloquee los clics */
+* {
+    pointer-events: auto !important;
+}
